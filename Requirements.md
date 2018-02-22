@@ -16,7 +16,7 @@ It may be important to use the following versions
         Freesurfer 5.3 
         MRIcroGL
         SPM 12
-        FSL
+        FSL v5
         itkGray 1.6.0.1 for Windows
         (optional) Python 3.4.3
         (optional) decoding toolbox v3.98
